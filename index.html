@@ -4,16 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Meep</title>
-<meta name="description" content="A word game for iPhone. Trace words on a letter grid before the clock runs out. Coming to iPhone in January 2027.">
+<meta name="description" content="A word game for iPhone. Trace words on a letter grid before the clock runs out. In beta now, coming soon to the App Store.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Meep by Shmeeble Games">
 <meta property="og:title" content="Meep">
-<meta property="og:description" content="A word game for iPhone. Trace words on a letter grid before the clock runs out. Coming to iPhone in January 2027.">
+<meta property="og:description" content="A word game for iPhone. Trace words on a letter grid before the clock runs out. In beta now, coming soon to the App Store.">
 <meta property="og:url" content="https://meep.shmeeblegames.com/">
 <meta property="og:image" content="https://meep.shmeeblegames.com/social-card.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="The Meep app icon">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meep">
+<meta name="twitter:description" content="A word game for iPhone. Trace words on a letter grid before the clock runs out. In beta now, coming soon to the App Store.">
+<meta name="twitter:image" content="https://meep.shmeeblegames.com/social-card.png?v=2">
+<meta name="twitter:image:alt" content="The Meep app icon">
+<link rel="canonical" href="https://meep.shmeeblegames.com/">
+<meta name="theme-color" content="#F2F5FC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#22282E" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
@@ -315,6 +323,7 @@ section.block { padding-block: 56px; display: grid; gap: var(--s5); }
 .head { display: grid; gap: var(--s3); max-width: 40rem; }
 .grid2 { display: grid; gap: var(--s5); }
 .grid3 { display: grid; gap: var(--s5); }
+.span2 { grid-column: 1 / -1; }
 @media (min-width: 44rem) { .grid2 { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 52rem) { .grid3 { grid-template-columns: repeat(3, 1fr); } }
 .stack { display: grid; gap: var(--s3); align-content: start; }
@@ -612,11 +621,11 @@ footer { border-top: 1px solid var(--hairline); margin-top: var(--s5); }
       <h1 class="wordmark" id="brand-heading" data-brand-tiles><span class="sr-only" data-brand>Meep</span></h1>
       <!-- Placeholder promise for David: the App Store subtitle draft. -->
       <p class="promise">Trace words. Beat the clock.</p>
-      <p class="lede">Find words on a grid of letter tiles before time runs out. Play the Daily Board, take on a friend, or match with someone new. Meep is in beta testing now and comes to the App Store in January 2027.</p>
+      <p class="lede">Find words on a grid of letter tiles before time runs out. Play the Daily Board, take on a friend, or match with someone new. Meep is in beta testing now and is coming soon to the App Store.</p>
       <div class="cta-row">
-        <!-- At launch (week of 11 January 2027), replace this pill with Apple's official
-             "Download on the App Store" badge linking to the listing. No badge before then. -->
-        <span class="status-pill"><span class="dot" aria-hidden="true"></span>Coming to iPhone in January</span>
+        <!-- At launch, replace this pill with Apple's official "Download on the App Store"
+             badge linking to the listing. No badge before then. The date is not set yet. -->
+        <span class="status-pill"><span class="dot" aria-hidden="true"></span>Coming soon to iPhone</span>
         <a class="key" href="https://testflight.apple.com/join/METkTBxc">Join the beta</a>
       </div>
       <p class="beta-note">The beta is free on TestFlight, Apple&rsquo;s app for testing iPhone apps. Open the link on your iPhone.</p>
@@ -700,18 +709,13 @@ footer { border-top: 1px solid var(--hairline); margin-top: var(--s5); }
   <section class="wrap block" id="games" aria-labelledby="games-h">
     <div class="head">
       <p class="eyebrow">Ways to play</p>
-      <h2 id="games-h">Four games, every board size</h2>
+      <h2 id="games-h">Three ways to play</h2>
     </div>
-    <div class="grid4">
+    <div class="grid3">
       <div class="card stack way">
         <span class="tag">Timed</span>
         <h3>Classic</h3>
         <p class="muted">As many words as you can before the clock runs out. Pick a fast clock or a longer one.</p>
-      </div>
-      <div class="card stack way">
-        <span class="tag">No clock</span>
-        <h3>Best of Three</h3>
-        <p class="muted">Play three words. The highest total of the three wins.</p>
       </div>
       <div class="card stack way">
         <span class="tag">Turn by turn</span>
@@ -757,7 +761,12 @@ footer { border-top: 1px solid var(--hairline); margin-top: var(--s5); }
           <span class="stage">4</span><span class="stage-line"></span>
           <span class="stage">5</span>
         </div>
-        <p>In the beta, Expedition is a short daily puzzle in five stages, each one beaten or not. Before release it becomes a road of levels. <a href="#next">See what's next</a>.</p>
+        <p>In the beta, Expedition is a short daily puzzle in five stages, each one beaten or not. A longer road of levels is planned for later. <a href="#next">See what's next</a>.</p>
+      </div>
+      <div class="keycap white daily span2">
+        <p class="eyebrow">Daily Puzzle</p>
+        <p class="big">One target. Beat the clock.</p>
+        <p>Every day brings a new target on its own board, such as scoring 1,200 in 60 seconds. Find it on Boards, right under the Daily Board.</p>
       </div>
     </div>
   </section>
@@ -862,14 +871,14 @@ footer { border-top: 1px solid var(--hairline); margin-top: var(--s5); }
       <p class="lede">Pick a theme in Appearance on the You page, in light or dark. Tap one to preview it first.</p>
     </div>
     <div class="themes">
-      <div class="card theme"><span class="swatch" style="background:#5771CC" aria-hidden="true"></span><div><strong>Your color</strong><span>Your own tile, in your color. The theme you start with.</span></div></div>
       <div class="card theme"><span class="swatch" style="background:linear-gradient(160deg,#7FB6F0,#F6C38B)" aria-hidden="true"></span><div><strong>Time of day</strong><span>A sky with the real moon, and the sun rising and setting at your local times.</span></div></div>
+      <div class="card theme"><span class="swatch" style="background:#5771CC" aria-hidden="true"></span><div><strong>Your color</strong><span>Your own tile, in your color.</span></div></div>
       <div class="card theme"><span class="swatch" style="background:linear-gradient(160deg,#E39A4C,#9CC7E8)" aria-hidden="true"></span><div><strong>Season</strong><span>Leaves, snow or blossom, by the time of year.</span></div></div>
       <div class="card theme"><span class="swatch" style="background:linear-gradient(160deg,#2B1D52,#E34FA0)" aria-hidden="true"></span><div><strong>Arcade</strong><span>A night look with glowing keys.</span></div></div>
       <div class="card theme"><span class="swatch" style="background:linear-gradient(160deg,#F4EFE4,#C9D8B6)" aria-hidden="true"></span><div><strong>Paper</strong><span>Rolling hills, drawn like paper.</span></div></div>
       <div class="card theme"><span class="swatch" style="background:var(--word-strong)" aria-hidden="true"></span><div><strong>Lexicon</strong><span>A wall of your own words. Opens once you have found 100.</span></div></div>
       <div class="card theme"><span class="swatch" style="background:linear-gradient(160deg,#E8D7B5,#8FBDB7)" aria-hidden="true"></span><div><strong>Plaza</strong><span>Today's Daily players walk the square. Opens when five friends you invite join.</span></div></div>
-      <div class="card theme"><span class="swatch" style="background:linear-gradient(160deg,#1F5A3A,#7FBF5A)" aria-hidden="true"></span><div><strong>Monstera</strong><span>A jungle. Coming with Expedition's first chapter.</span></div></div>
+      <div class="card theme"><span class="swatch" style="background:linear-gradient(160deg,#1F5A3A,#7FBF5A)" aria-hidden="true"></span><div><strong>Monstera</strong><span>A jungle. Coming later.</span></div></div>
     </div>
   </section>
 
@@ -903,7 +912,7 @@ footer { border-top: 1px solid var(--hairline); margin-top: var(--s5); }
     <div class="head">
       <p class="eyebrow">What's next</p>
       <h2 id="next-h">Where Meep is headed</h2>
-      <p class="lede">Where things stand in November 2026. Plans can change, and this page will change with them.</p>
+      <p class="lede">Where things stand in December 2026. Plans can change, and this page will change with them.</p>
     </div>
     <div class="next">
       <div class="card">
@@ -911,24 +920,23 @@ footer { border-top: 1px solid var(--hairline); margin-top: var(--s5); }
         <h3>In beta</h3>
         <ul>
           <li><span>Beta testers play Meep on TestFlight, with a new build most weeks. <a href="https://testflight.apple.com/join/METkTBxc">Join the beta</a>.</span></li>
+          <li><span><b>The Daily Puzzle</b> is in the beta now, with its own card on Boards.</span></li>
           <li><span>Everything above is in the beta today, except what is marked as coming.</span></li>
         </ul>
       </div>
       <div class="card">
-        <p class="phase eyebrow">Before release, January 2027</p>
+        <p class="phase eyebrow">Coming soon</p>
         <h3>Coming to the App Store</h3>
         <ul>
-          <li><span><b>Expedition becomes a road of levels.</b> Chapter 1 is the Jungle, 25 levels. Finishing it unlocks the Monstera theme.</span></li>
-          <li><span><b>A Daily Puzzle</b> beside the Daily Board: reach a target score before the clock runs out.</span></li>
-          <li><span><b>A simpler New sheet</b>, with fewer steps to start a game, and a place of its own for Duel.</span></li>
-          <li><span><b>Release</b> on the App Store in the United States and Canada.</span></li>
+          <li><span><b>Finishing touches</b> from the beta, so the first public version is a polished one.</span></li>
+          <li><span><b>Release</b> on the App Store in the United States and Canada. The date will be posted here once it is set.</span></li>
         </ul>
       </div>
       <div class="card later">
         <p class="phase eyebrow">After release</p>
         <h3>Further out</h3>
         <ul class="later">
-          <li><span><b>More Expedition chapters</b>, with new kinds of boards and challenges.</span></li>
+          <li><span><b>Expedition becomes a road of levels</b>, starting with a jungle chapter that unlocks the Monstera theme.</span></li>
           <li><span><b>Ads in the free game</b>, with a way to pay to remove them. Nothing you buy will help you score.</span></li>
           <li><span><b>Android and the web</b> are being explored, including a party played on a TV through a browser.</span></li>
         </ul>
@@ -945,7 +953,7 @@ footer { border-top: 1px solid var(--hairline); margin-top: var(--s5); }
     <div class="faq">
       <details open>
         <summary>When does it come out?<span class="plus" aria-hidden="true">+</span></summary>
-        <p class="answer">January 2027, on the App Store. Until then you can play the beta: <a href="https://testflight.apple.com/join/METkTBxc">join it on TestFlight</a> from your iPhone.</p>
+        <p class="answer">Soon, on the App Store. The date isn't set yet, and it will be posted here first. Until then you can play the beta: <a href="https://testflight.apple.com/join/METkTBxc">join it on TestFlight</a> from your iPhone.</p>
       </details>
       <details>
         <summary>Is it free?<span class="plus" aria-hidden="true">+</span></summary>
